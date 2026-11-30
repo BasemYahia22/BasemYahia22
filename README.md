@@ -1,70 +1,114 @@
-<h1 align="center">Hi 👋, I'm Basem Yahia</h1>
+ <h1 align="center">Hi 👋, I'm Basem Yahia</h1>
 
 <h3 align="center">
-Frontend Engineer | React • Next.js • TypeScript
+Junior Oracle Fusion Technical Developer | Software Developer
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Frontend+Engineer;React+%7C+Next.js+%7C+TypeScript;Building+Modern+Web+Applications;Exploring+Svelte+%26+SvelteKit;Computer+Science+Enthusiast" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=750&lines=Software+Developer;Oracle+SQL+%7C+Database+Fundamentals;React+%7C+Next.js+%7C+TypeScript;REST+APIs+%26+Web+Development;Exploring+Oracle+Fusion+Cloud" />
 </p>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm **Basem Yahia**, a Frontend Engineer from **Egypt 🇪🇬** passionate about building modern, responsive, and user-focused web applications.
+I'm **Basem Yahia**, a Computer Science graduate from **Fayoum University, Egypt 🇪🇬**, passionate about software development, databases, and building practical technology solutions.
 
-My primary stack is **React, Next.js, TypeScript, Tailwind CSS, and JavaScript**. I enjoy transforming ideas into clean, scalable, and maintainable applications while continuously improving my software engineering skills.
+I have a background in **Frontend Development**, working with JavaScript, TypeScript, React, Next.js, and modern web technologies. I've built real-world applications involving REST API integration, authentication, state management, and data handling.
 
-Currently, I'm expanding my knowledge in **Svelte & SvelteKit** while strengthening my Computer Science fundamentals and building production-ready applications.
+Currently, I'm focusing on expanding my knowledge in **Oracle Database and SQL** while transitioning toward **Oracle Fusion Cloud Technical Development**.
 
----
+I'm also preparing for my upcoming Oracle Fusion Cloud Developer training at **Global Academy**.
 
-# 🚀 Current Focus
-
-- ⚛️ Building modern React applications
-- 🚀 Learning Next.js
-- ⚡ Exploring Svelte & SvelteKit
-- 📚 Strengthening Computer Science fundamentals
-- 💡 Building production-ready projects
-- ✨ Writing clean and maintainable code
+I believe in continuous learning, understanding concepts from the fundamentals, and applying what I learn through practical projects.
 
 ---
 
-# 💻 Tech Stack
+## 🎯 Current Focus
 
-### Languages
+- 🗄️ Learning Oracle Database fundamentals and SQL
+- 🔍 Practicing SQL queries, joins, subqueries, and database concepts
+- 🧩 Exploring PL/SQL and database programming
+- 🔗 Strengthening my understanding of REST APIs, JSON, and HTTP
+- ☁️ Preparing for Oracle Fusion Cloud Technical Development
+- ⚛️ Building on my existing React and TypeScript experience
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=js,ts" />
+<img src="https://skillicons.dev/icons?i=js,ts,cpp,python" />
 </p>
 
-### Frontend
+- **JavaScript:** ES6+ and Modern JavaScript
+- **TypeScript:** Type-safe application development
+- **C++:** Object-Oriented Programming (OOP) and Data Structures
+- **Python:** Basic fundamentals (Self-Learning)
+
+### Database & Backend Concepts
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,firebase" />
+</p>
+
+- Oracle Database
+- Oracle SQL
+- Database Fundamentals
+- REST APIs
+- JSON & HTTP
+
+### Frontend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,react,nextjs,svelte,vite" />
 </p>
 
-### Tools
+### Tools & Technologies
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,firebase,vercel,npm" />
 </p>
 
 ---
-# 📚 Currently Learning
 
-- Next.js
-- Svelte
-- SvelteKit
-- Computer Science
-- Software Engineering
-- Clean Code
-- Design Patterns
+## 📚 Currently Learning
+
+- Oracle SQL
+- Database Design & Normalization
+- PL/SQL Fundamentals
+- Database Programming
+- REST API Integration
+- Oracle Fusion Cloud Concepts
+- Software Engineering Fundamentals
 
 ---
 
-# 🌍 Connect With Me
+## 🚀 Featured Projects
+
+### EasyBio – Medical Platform
+
+A web-based medical platform with authentication, role-based access control, wallet management, subscriptions, exams, and content management.
+
+**Technologies:** React, Redux Toolkit, Material UI, REST APIs
+
+🔗 [Live Demo](https://easybio-drabdelrahman.com/)
+
+### Nexus5Core – E-commerce Platform
+
+An e-commerce application built with modern frontend technologies.
+
+**Technologies:** Svelte, SvelteKit, TypeScript, Tailwind CSS, Firebase
+
+🔗 [Live Demo](https://nexus5core-ecommerce.vercel.app/)
+
+🔗 [GitHub Repository](https://github.com/BasemYahia22/Nexus5core-Ecommerce)
+
+---
+
+## 🌍 Connect With Me
 
 <p align="left">
 
@@ -88,7 +132,7 @@ Currently, I'm expanding my knowledge in **Svelte & SvelteKit** while strengthen
 
 ---
 
-# 💭 Favorite Quote
+## 💭 Favorite Quote
 
 > "First, solve the problem. Then, write the code."
 
@@ -97,5 +141,7 @@ Currently, I'm expanding my knowledge in **Svelte & SvelteKit** while strengthen
 ---
 
 <h3 align="center">
-⭐ Thanks for visiting my profile. Feel free to explore my repositories and let's build something amazing together!
+⭐ Thanks for visiting my profile!
+<br/>
+Feel free to explore my repositories and connect with me.
 </h3>
